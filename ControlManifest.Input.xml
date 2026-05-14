@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Showcase.Controls" constructor="QualityGateControl" version="1.0.0" display-name-key="QualityGateControl" description-key="Quality gate status badge for Dynamics 365 records" control-type="standard">
+    <property name="score" display-name-key="Score" description-key="Quality gate score from 0 to 100" of-type="Whole.None" usage="bound" required="true" />
+    <property name="label" display-name-key="Label" description-key="Quality gate label" of-type="SingleLine.Text" usage="input" required="false" />
+    <resources>
+      <code path="dist/index.js" order="1" />
+    </resources>
+  </control>
+</manifest>
